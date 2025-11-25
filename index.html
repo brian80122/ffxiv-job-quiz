@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FFXIV 職業選擇測驗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>FFXIV 職業選擇測驗</h1>
+        <div class="description">
+            <p>此測驗是由2021年日本FFXIV跟Lawson 合作所推出的職業性格測驗</p>
+            <p>提供給新人們做職業選擇參考</p>
+            <p class="notice">請注意，本測驗並不包含7.0版本的新職業繪靈法師&毒蛇劍士</p>
+            <p class="notice">職業中文譯名均以繁中官方為主</p>
+        </div>
+        <div id="quiz-container">
+            <div id="question-container">
+                <h2 id="question-text"></h2>
+                <div id="options-container"></div>
+            </div>
+            <div id="result-container" style="display: none;">
+                <h2>你的職業是：</h2>
+                <p id="result-text"></p>
+                <button onclick="location.reload()">重新測驗</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
